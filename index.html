@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>klassekode</title>
+    <script type="module" crossorigin src="/assets/index-DOAl40wN.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BJ0s1z6B.css">
+  </head>
+  <body>
+    <div id="app">
+      <!-- Login-seksjon -->
+      <section id="login-section">
+        <h1>Log in</h1>
+        <form id="login-form">
+          <input type="email" name="email" id="email" placeholder="E-post" required />
+          <input type="password" name="password" id="password" placeholder="Passord" required />
+          <button type="submit">Log in</button>
+        </form>
+        <p id="login-error" class="error hidden"></p>
+      </section>
+
+      <!-- Todo-seksjon -->
+
+
+      <section id="todo-section" class="hidden">
+        <div class="header">
+          <h1>Mine oppgaver</h1>
+          <button id="logout-btn">Log out</button>
+        </div>
+
+        <form id="add-form">
+          <input type="text" id="new-title" placeholder="Hva må gjøres?" required />
+          <select id="new-priority">
+            <option value="low">Lav prioritet</option>
+            <option value="medium" selected>Medium prioritet</option>
+            <option value="high">Høy prioritet</option>
+          </select>
+          <button type="submit">Legg til</button>
+        </form>
+
+        <p id="status-message" class="hidden"></p>
+
+        <ul id="todo-list"></ul>
+      </section>
+
+
+
+    </div>
+
+  </body>
+</html>
